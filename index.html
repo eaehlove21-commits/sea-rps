@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>海帶拳 🌊</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-bar"><h1>海帶拳 🌊</h1></div>
+
+  <div class="game-container">
+    <p class="rule">海帶🌿 勝 鯊魚🦈｜鯊魚🦈 勝 章魚🐙｜章魚🐙 勝 海帶🌿</p>
+
+    <div class="score-row">
+      <div id="scoreText">你：0</div>
+      <div id="scoreTextComp">電腦：0</div>
+    </div>
+
+    <div class="result-box">
+      <div id="resultText">請出拳！</div>
+    </div>
+
+    <div class="choices">
+      <button class="choice" data-choice="海帶">🌿<span>海帶</span></button>
+      <button class="choice" data-choice="章魚">🐙<span>章魚</span></button>
+      <button class="choice" data-choice="鯊魚">🦈<span>鯊魚</span></button>
+    </div>
+
+    <div class="controls">
+      <button id="resetBtn" class="reset-btn">重新開始</button>
+      <a id="shareLink" class="share-link" href="#" onclick="shareGame()">分享連結</a>
+    </div>
+
+    <p class="hint">建議：在 iPhone 上使用 Safari，按「分享 → 加到主畫面」能像 App 一樣使用。</p>
+  </div>
+
+  <audio id="winSound" src="sounds/win.wav"></audio>
+  <audio id="loseSound" src="sounds/lose.wav"></audio>
+  <audio id="drawSound" src="sounds/draw.wav"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
